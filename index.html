@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nourish AI — Smart calorie tracking</title>
+  <meta name="description" content="Nourish AI is a personal calorie, macro, food-density and activity-aware nutrition tracker.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="index.html" aria-label="Nourish AI home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M29 15c0-6 5-10 11-8 5 2 8 7 7 12 6 0 10 5 9 11-1 6-7 10-13 8-2 5-8 8-14 6-6-2-9-8-7-14-6 1-11-3-11-9 0-7 7-11 13-8 1 1 3 1 5 2Z" fill="url(#g)"/>
+            <path d="M29 38c-4 7-8 13-16 19" stroke="white" stroke-width="5" stroke-linecap="round"/>
+            <path d="M31 39c6 5 9 9 12 16" stroke="white" stroke-width="5" stroke-linecap="round"/>
+            <defs><linearGradient id="g" x1="14" x2="53" y1="8" y2="43"><stop stop-color="#fff"/><stop offset=".55" stop-color="#cfd3da"/><stop offset="1" stop-color="#737984"/></linearGradient></defs>
+          </svg>
+        </span>
+        Nourish AI
+      </a>
+      <div class="nav-links">
+        <a href="#tracker">Web tracker</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="shell hero">
+      <div>
+        <p class="eyebrow">Personal nutrition intelligence</p>
+        <h1>Nourish AI</h1>
+        <p class="lead">
+          A quiet calorie tracker for protein-first logging, food-density awareness, cautious activity credits, and weekly coaching reports.
+        </p>
+        <div class="actions">
+          <a class="button" href="#tracker">Try the web tracker</a>
+          <a class="button secondary" href="privacy.html">Privacy Policy</a>
+          <a class="button secondary" href="terms.html">Terms</a>
+        </div>
+        <p class="hero-note">Built for personal use. Health and activity data stay under your control.</p>
+      </div>
+
+      <div class="phone" aria-label="Nourish AI dashboard preview">
+        <div class="screen">
+          <div class="topbar">
+            <div>
+              <strong>Nourish AI</strong>
+              <div class="date">Thursday, 25 Jun</div>
+            </div>
+            <div class="icon-pill">+</div>
+          </div>
+          <div class="day-strip">
+            <div class="day"><span>M</span><strong>22</strong></div>
+            <div class="day"><span>T</span><strong>23</strong></div>
+            <div class="day"><span>W</span><strong>24</strong></div>
+            <div class="day active"><span>T</span><strong>25</strong></div>
+            <div class="day"><span>F</span><strong>26</strong></div>
+            <div class="day"><span>S</span><strong>27</strong></div>
+          </div>
+          <div class="calories">
+            <span class="number" data-calories>1,041</span>
+            <span class="target">of 2,134 kcal</span>
+            <div class="bar"><div class="bar-fill" data-bar style="width:49%"></div></div>
+            <span class="left" data-left>1,093 left</span>
+          </div>
+          <div class="mini-metrics">
+            <div class="metric">
+              <strong class="protein" data-protein>68/120g</strong>
+              <div class="micro"><i data-protein-bar style="width:56%;background:var(--protein)"></i></div>
+              <span>Protein</span>
+            </div>
+            <div class="metric">
+              <strong class="carbs" data-carbs>92/267g</strong>
+              <div class="micro"><i data-carbs-bar style="width:34%;background:var(--carbs)"></i></div>
+              <span>Carbs</span>
+            </div>
+            <div class="metric">
+              <strong class="fat" data-fat>34/65g</strong>
+              <div class="micro"><i data-fat-bar style="width:52%;background:var(--fat)"></i></div>
+              <span>Fat</span>
+            </div>
+          </div>
+          <div class="log">
+            <h3>Today</h3>
+            <div class="food">
+              <div><strong>Greek Yoghurt Bowl</strong><small>31g P · 28g C · 8g F</small></div>
+              <span class="density green">Light</span>
+            </div>
+            <div class="food">
+              <div><strong>Chicken Rice Bowl</strong><small>48g P · 66g C · 16g F</small></div>
+              <span class="density green">Light</span>
+            </div>
+            <div class="food">
+              <div><strong>Dark Chocolate</strong><small>139 kcal</small></div>
+              <span class="density orange">Dense</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell">
+      <h2 class="section-title">Same principles as the iPhone app.</h2>
+      <p class="section-copy">
+        The web version is intentionally lightweight: a public landing page, legal pages for API providers, and a simple local tracker that mirrors the main ideas from the iOS app.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Protein first</h3>
+          <p>Macros are visible without moralising the day. Protein, carbs and fats use consistent colours across the interface.</p>
+        </div>
+        <div class="card">
+          <h3>Food density</h3>
+          <p>Foods can be treated as light, balanced, dense or very dense so progress is easier to reason about than calories alone.</p>
+        </div>
+        <div class="card">
+          <h3>Activity-aware</h3>
+          <p>Oura and Apple Health activity can inform cautious calorie credits while keeping the base target visible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" id="tracker">
+      <h2 class="section-title">Web tracker</h2>
+      <p class="section-copy">This browser demo stores entries locally on this device only. It is not a medical device and does not replace the iOS app.</p>
+      <div class="web-app">
+        <form class="card tracker" data-form>
+          <label>Food name
+            <input name="name" required placeholder="e.g. Protein Works Whey 360">
+          </label>
+          <label>Calories
+            <input name="calories" type="number" min="0" required placeholder="111">
+          </label>
+          <div class="macro-grid">
+            <label>Protein
+              <input name="protein" type="number" min="0" step="0.1" placeholder="20">
+            </label>
+            <label>Carbs
+              <input name="carbs" type="number" min="0" step="0.1" placeholder="5.8">
+            </label>
+            <label>Fat
+              <input name="fat" type="number" min="0" step="0.1" placeholder="0.9">
+            </label>
+          </div>
+          <label>Density
+            <select name="density">
+              <option value="green">Light</option>
+              <option value="yellow">Balanced</option>
+              <option value="orange">Dense</option>
+              <option value="red">Very Dense</option>
+            </select>
+          </label>
+          <button class="button" type="submit">Add food</button>
+        </form>
+        <div class="card">
+          <h3>Logged foods</h3>
+          <div class="result-list" data-results></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <span>© 2026 Nourish AI. Personal nutrition tracking.</span>
+      <span>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
