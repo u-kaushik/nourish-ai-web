@@ -34,6 +34,14 @@ https://YOUR_DOMAIN/terms.html
 - Website: `https://YOUR_DOMAIN/`
 - Privacy Policy: `https://YOUR_DOMAIN/privacy.html`
 - Terms of Service: `https://YOUR_DOMAIN/terms.html`
-- Redirect URI if using OAuth later: `nourishai://oura/callback`
+- Redirect URI: `https://YOUR_DOMAIN/.netlify/functions/oura-callback`
 
-The iOS app currently supports personal Oura access tokens. OAuth callback handling can be added later if needed.
+The iOS app uses Oura OAuth2. The Netlify Function exchanges the authorization code and refresh tokens server-side so the Oura client secret is never embedded in the app or static site.
+
+Required Netlify environment variables:
+
+```text
+OURA_CLIENT_ID
+OURA_CLIENT_SECRET
+OURA_REDIRECT_URI
+```
