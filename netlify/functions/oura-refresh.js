@@ -27,14 +27,13 @@ exports.handler = async (event) => {
   try {
     const body = new URLSearchParams({
       grant_type: "refresh_token",
-      refresh_token: refreshToken,
-      client_id: clientId,
-      client_secret: clientSecret
+      refresh_token: refreshToken
     });
 
     const response = await fetch(OURA_TOKEN_URL, {
       method: "POST",
       headers: {
+        Authorization: basicAuth(clientId, clientSecret),
         "Content-Type": "application/x-www-form-urlencoded",
         Accept: "application/json"
       },
@@ -46,6 +45,10 @@ exports.handler = async (event) => {
     return json(502, { error: "refresh_failed" });
   }
 };
+
+function basicAuth(clientId, clientSecret) {
+  return `Basic ${Buffer.from(`${clientId}:${clientSecret}`).toString("base64")}`;
+}
 
 function json(statusCode, body) {
   return {

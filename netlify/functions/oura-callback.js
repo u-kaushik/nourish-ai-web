@@ -29,14 +29,13 @@ exports.handler = async (event) => {
     const body = new URLSearchParams({
       grant_type: "authorization_code",
       code,
-      redirect_uri: redirectUri,
-      client_id: clientId,
-      client_secret: clientSecret
+      redirect_uri: redirectUri
     });
 
     const response = await fetch(OURA_TOKEN_URL, {
       method: "POST",
       headers: {
+        Authorization: basicAuth(clientId, clientSecret),
         "Content-Type": "application/x-www-form-urlencoded",
         Accept: "application/json"
       },
@@ -70,6 +69,10 @@ function decodeState(rawState) {
   } catch {
     return null;
   }
+}
+
+function basicAuth(clientId, clientSecret) {
+  return `Basic ${Buffer.from(`${clientId}:${clientSecret}`).toString("base64")}`;
 }
 
 function redirectWithParams(returnUri, params) {
